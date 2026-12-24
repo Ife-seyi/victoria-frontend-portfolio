@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@theme {
+  --color-paper: #F7F4EC; --color-ink: #22201D; --color-muted: #635D55;
+  --color-wine: #6E2233; --color-rule: #D9D2C5;
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-sans: "Manrope", system-ui, sans-serif;
+}
+@layer base {
+  body { @apply bg-paper font-sans text-ink text-[1.0625rem] leading-relaxed; }
+  :focus-visible { outline: 2px solid var(--color-wine); outline-offset: 3px; }
+}
+@utility wrap { width: 100%; max-width: 80rem; margin-inline: auto; padding-inline: 1.25rem; }
+@utility h2 { font-family: var(--font-serif); font-size: clamp(2.25rem, 4vw, 3.5rem); line-height: 1.05; }
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+  a { transition: color .15s; }
+}
